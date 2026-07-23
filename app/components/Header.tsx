@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import <Logo></Logo> from "./logo";
+import Logo from "./Logo";
 import { AnimatePresence, motion } from "framer-motion";
 
 export default function Header() {
@@ -13,19 +13,8 @@ export default function Header() {
 
         {/* LOGO */}
         <a href="/" className="flex items-start">
-          <Image
-            <Logo size={40} />
-            alt="TINTI Architecture"
-            width={40}
-            height={68}
-            priority
-            style={{
-              width: "40px",
-              height: "auto",
-              display: "block",
-            }}
-          />
-        </a>
+  <Logo size={40} />
+</a>
 
         {/* MENU */}
         <div
