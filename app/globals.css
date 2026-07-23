@@ -1,26 +1,123 @@
 @import "tailwindcss";
 
+/* ===========================
+   TINTI Architecture
+   Design System
+=========================== */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F7F5F2;
+  --foreground: #111111;
+
+  --text: #111111;
+  --text-light: #6E6E6E;
+
+  --accent: #C4B39B;
+
+  --border: rgba(17, 17, 17, 0.08);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+
+  font-family: var(--font-geist), system-ui, sans-serif;
+
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  overflow-x: hidden;
+}
+
+/* ===========================
+   TYPOGRAPHIE
+=========================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 300;
+  letter-spacing: -0.03em;
+}
+
+p {
+  line-height: 1.7;
+  color: var(--text-light);
+}
+
+/* ===========================
+   LIENS
+=========================== */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ===========================
+   BOUTONS
+=========================== */
+
+button {
+  font: inherit;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+/* ===========================
+   IMAGES
+=========================== */
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===========================
+   SELECTION
+=========================== */
+
+::selection {
+  background: #111111;
+  color: white;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f2f0ec;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c4b39b;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a99579;
 }
